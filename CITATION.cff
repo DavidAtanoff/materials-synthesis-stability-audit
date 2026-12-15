@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite this repository and the original dataset paper."
+title: "Materials Synthesis Stability Audit: r2SCAN re-audit of solid-state synthesis byproduct anomalies"
+abstract: >-
+  A reproducible r2SCAN re-audit of the off-hull impurity anomaly in 80,806
+  text-mined solid-state synthesis recipes. Of 180 off-hull records with complete
+  pure-r2SCAN Materials Project coverage, 172 resolve to <= 0.05 eV/atom and the
+  remaining 8 are forensically explained by missing ground states, high-temperature
+  phases, high-pressure context, incomplete reaction kinetics, and extraction context.
+type: software
+authors:
+  - family-names: Atanoff
+    given-names: David
+    alias: DavidAtanoff
+    website: "https://github.com/DavidAtanoff"
+version: 1.0.0
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/DavidAtanoff/materials-synthesis-stability-audit"
+keywords:
+  - solid-state synthesis
+  - materials project
+  - r2SCAN
+  - thermodynamic stability
+  - text mining
+  - impurity phases
+references:
+  - type: article
+    title: "Text-mined dataset of solid-state syntheses with impurity phases using Large Language Model"
+    authors:
+      - family-names: Lee
+        given-names: Sanghoon
+      - family-names: Cruse
+        given-names: K.
+      - family-names: Baibakova
+        given-names: V.
+      - family-names: Ceder
+        given-names: Gerbrand
+      - family-names: Jain
+        given-names: Anubhav
+    journal: Scientific Data
+    volume: 12
+    start: 1969
+    year: 2025
+    doi: "10.1038/s41597-025-06222-y"
+  - type: dataset
+    title: "Text-mined dataset of solid-state syntheses with impurity phases using Large Language Model"
+    authors:
+      - family-names: Lee
+        given-names: Sanghoon
+      - family-names: Cruse
+        given-names: K.
+      - family-names: Baibakova
+        given-names: V.
+      - family-names: Ceder
+        given-names: Gerbrand
+      - family-names: Jain
+        given-names: Anubhav
+    year: 2025
+    doi: "10.6084/m9.figshare.30423274"

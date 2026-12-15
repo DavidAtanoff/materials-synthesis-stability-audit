@@ -1,0 +1,22 @@
+section,metric,value,basis
+dataset,total_records,80806,"Lee et al. (2025), Figshare v1; 80,441 unique recipes after exact-duplicate removal"
+dataset,impure_records_unique,18808,"23.38% of 80,441 unique recipes"
+mapping,records_with_target_and_impurity_hulls,4831,Records with mapped MP target and byproduct hull values
+legacy_off_hull,records_all_impurities_less_stable_than_target,659,Minimum embedded gap > 0.001 eV/atom
+legacy_off_hull,records_in_reaudit_table,656,3 target MP IDs absent from the MP cache
+legacy_off_hull,embedded_gap_gt_0.05,122,Of the 656 re-audit records
+legacy_off_hull,embedded_gap_gt_0.10,42,Of the 656 re-audit records
+reaudit_coverage,records_with_complete_pure_r2scan,180,Target and all byproducts have pure r2SCAN
+reaudit_coverage,records_without_complete_pure_r2scan,476,Of the 656 re-audit records
+reaudit_180,r2scan_gap_le_0.05,172,Includes 161 positive gaps and 11 negative gaps
+reaudit_180,r2scan_gap_0_to_0.05,161,Resolved to the screening range
+reaudit_180,r2scan_gap_negative,11,Byproduct more stable than target
+reaudit_180,r2scan_gap_gt_0.05,8,Residual anomalies; all 8 forensically explained
+reaudit_180,embedded_gap_gt_0.05,16,Using stored mp_eabovehull values
+reaudit_180,embedded_gt_0.05_resolved_le_0.05,9,Scheme-sensitive records
+reaudit_180,embedded_gt_0.05_remains_gt_0.05,7,Persistent residuals
+reaudit_180,embedded_le_0.05_rises_gt_0.05,1,Mg2Si -> Mg9Si5
+provenance,random_phases_checked,50,Stored mp_eabovehull vs live MP OPTIMADE
+provenance,matches_mixed_gga_gga_plus_u_r2scan,50,100% of 50 within 1e-6 eV/atom
+provenance,matches_pure_gga_gga_plus_u,44,88% of 50
+provenance,matches_pure_r2scan,24,85.7% of 28 phases with pure r2SCAN available
