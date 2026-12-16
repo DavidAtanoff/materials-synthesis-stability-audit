@@ -428,7 +428,7 @@ These are text-mining limitations of the kind the original dataset paper already
    - re-check r²SCAN functional behavior for AlCr₂, CoSb, Co₂Ti (C15/C36), Cr₂B (Fddd), Cr₅Si₃;
    - add pressure to the dataset schema and tag HPHT/DAC records (Mg₂Si/Mg₉Si₅, Mn₃B₄/MnB₂);
    - retain the temperature and excess-amount modifiers in records (Cr₂AlC PLS series, MnB +3 wt% Mn, CoTi SHS combustion T).
-4. **Reuse and verification:** the 180-record table, 8-row forensic classification CSV, and 38-line verifier in this repository reproduce all counts; corrections to mappings or MP IDs are welcome through repository issues.
+4. **Reuse and verification:** the 180-record table, 8-row forensic classification CSV, and 40-line verifier in this repository reproduce the 180-record table and live r²SCAN gaps; the funnel counts in `data/legacy_off_hull_summary.csv` document the source pipeline and are not recomputed by the verifier. Corrections to mappings or MP IDs are welcome through repository issues.
 
 ---
 

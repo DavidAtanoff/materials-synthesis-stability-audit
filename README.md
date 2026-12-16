@@ -122,7 +122,7 @@ For rows with multiple byproducts, `mp_id` lists the target first, then each byp
 
 ### Audit script
 
-`run_audit.py` is a compact 38-line verifier. It checks the packaged 180-record table offline in under one second. With `--live`, it re-queries MP OPTIMADE in five batches and verifies all 180 gaps against live pure-r²SCAN values.
+`run_audit.py` is a compact 40-line verifier. It checks the packaged 180-record table offline in under one second. With `--live`, it re-queries MP OPTIMADE in five batches and verifies all 180 gaps against live pure-r²SCAN values.
 
 ```bash
 git clone https://github.com/DavidAtanoff/materials-synthesis-stability-audit.git
@@ -156,7 +156,7 @@ OK
 3. **Gap calculation.** For each record with complete pure-r²SCAN coverage for the target and all mapped byproducts, compute `min_i E_hull_r2scan(byproduct_i) − E_hull_r2scan(target)`. The embedded gap uses the same formula with the stored dataset hull values.
 4. **Screening cutoff.** Flag records above 0.05 eV/atom for follow-up. Then test each residual against experimental phase diagrams, polymorph structures, synthesis parameters, volatility, kinetics, and extracted text.
 
-The forensic report is self-contained. It includes per-pair synthesis conditions (temperature, time, precursors, atmosphere), experimental phase status, explicit tests of high-temperature entropy, volatility, kinetic trapping, and extraction error, plus 20 references. Where full texts were paywalled, the report identifies the limitation and bases its verdict on abstracts, accessible sections, and secondary phase-diagram assessments.
+The forensic report is self-contained except for record IDs that refer to the external Figshare dataset. It includes per-pair synthesis conditions (temperature, time, precursors, atmosphere), experimental phase status, explicit tests of high-temperature entropy, volatility, kinetic trapping, and extraction error, plus 20 references. Where full texts were paywalled, the report identifies the limitation and bases its verdict on abstracts, accessible sections, and secondary phase-diagram assessments.
 
 ## Important correction: `Li4P2S6` is not one of the eight
 

@@ -45,7 +45,7 @@ references:
     start: 1969
     year: 2025
     doi: "10.1038/s41597-025-06222-y"
-  - type: dataset
+  - type: data
     title: "Text-mined dataset of solid-state syntheses with impurity phases using Large Language Model"
     authors:
       - family-names: Lee

@@ -27,7 +27,9 @@ if "--live" in sys.argv:
         flt = " OR ".join(f'id="{i}"' for i in ids[k:k + 40])
         url = "https://optimade.materialsproject.org/v1/structures"
         params = {"filter": flt, "page_limit": 100, "response_fields": "_mp_stability"}
-        for x in requests.get(url, params=params, timeout=60).json()["data"]:
+        response = requests.get(url, params=params, timeout=60)
+        response.raise_for_status()
+        for x in response.json()["data"]:
             cache[x["id"]] = x["attributes"]["_mp_stability"]["r2scan"]["energy_above_hull"]
     worst = 0.0
     for r in rows:
