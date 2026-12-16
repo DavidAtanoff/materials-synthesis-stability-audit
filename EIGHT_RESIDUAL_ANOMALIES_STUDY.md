@@ -29,7 +29,7 @@ The table keeps the requested four classes and expands **A** into two sub-mechan
 - **D** — literature text-mining / extraction/context artifact.
 
 | # | Target → byproduct | MP IDs (target / byproduct) | r²SCAN gap (eV/atom) | Primary class | Secondary drivers | One-line physical verdict | Confidence |
-|---|---|---|---|---:|---|---|---|---|
+|---|---|---|---:|---|---|---|---|
 | 1 | MnB → Mn₂B | mp-8365 / mp-20318 | 0.0985 | **A2** | C (deliberate +3 wt% Mn), D (excess omitted) | Experimental Mn₂B is stable; MP has only the tI12 polymorph and omits the oF48 ground state (−0.41 eV/atom lower in the literature). The <3 wt% Mn₂B impurity is driven by the Mn-rich charge used to compensate Mn evaporation. | High |
 | 2 | Mg₂Si → Mg₉Si₅ | mp-1367 / mp-542854 | 0.0684 | **D** | A-type high-P phase boundary (not entropy) | High-pressure laser-heated DAC/large-volume-press study; Mg₉Si₅ is stabilized above ~3 GPa and ~970 K and reverts to Mg₂Si + Si above 530 K at 1 atm. Extraction omitted pressure. | High |
 | 3 | CrB → Cr₂B | mp-1080664 / mp-15809 | 0.0672 | **A2** | D/B (Cr₂B is a 700–800 °C transient; record uses 850 °C) | Cr₂B (Fddd, oF48) is an equilibrium Cr–B phase; MP r²SCAN places both Cr₂B entries ~0.067 above hull while GGA puts them on the hull. The paper reports high-purity CrB at 850 °C; Cr₂B is seen at 700–800 °C. | High (DFT); medium (exact 850 °C phase purity) |
