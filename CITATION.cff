@@ -16,7 +16,9 @@ authors:
 version: 1.0.0
 date-released: "2026-12-15"
 license: MIT
+doi: "10.5281/zenodo.25263018"
 repository-code: "https://github.com/DavidAtanoff/materials-synthesis-stability-audit"
+url: "https://github.com/DavidAtanoff/materials-synthesis-stability-audit"
 keywords:
   - solid-state synthesis
   - materials project

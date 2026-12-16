@@ -2,8 +2,11 @@
 
 **r²SCAN re-audit of off-hull byproduct phases in 80,806 LLM-mined solid-state synthesis recipes**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25263018.svg)](https://doi.org/10.5281/zenodo.25263018)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/)
+
+**Archived release (v1.0.0):** Zenodo DOI [10.5281/zenodo.25263018](https://doi.org/10.5281/zenodo.25263018)
 
 ## Overview
 
@@ -171,9 +174,13 @@ The forensic report is self-contained. It includes per-pair synthesis conditions
 
 ## Citation
 
-If you use this audit, please cite this repository via [`CITATION.cff`](CITATION.cff) and cite the original dataset paper:
+If you use this audit, please cite the archived release and the original dataset paper:
 
+> Atanoff, D. (2026). *Materials Synthesis Stability Audit: r2SCAN re-audit of solid-state synthesis byproduct anomalies* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25263018
+>
 > Lee, S., Cruse, K., Baibakova, V., Ceder, G., Jain, A. “Text-mined dataset of solid-state syntheses with impurity phases using Large Language Model.” *Scientific Data* **12**, 1969 (2025). DOI: `10.1038/s41597-025-06222-y`.
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
