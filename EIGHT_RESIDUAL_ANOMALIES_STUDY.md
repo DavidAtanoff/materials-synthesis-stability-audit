@@ -3,7 +3,7 @@
 **Study date:** 15 December 2026  
 **Dataset:** Lee, S., Cruse, K., Baibakova, V., Ceder, G., Jain, A. “Text-mined dataset of solid-state syntheses with impurity phases using Large Language Model.” *Scientific Data* **12**, 1969 (2025). DOI `10.1038/s41597-025-06222-y`. Figshare record `10.6084/m9.figshare.30423274` (v1).  
 **Scope:** forensic resolution of the 8 target→byproduct pairs that remained above the 0.05 eV/atom pure-r²SCAN gap cutoff in the 180-record re-audit. No new DFT calculation and no wet-lab synthesis were performed.  
-**Status:** investigation complete; no GitHub issue or email has been sent.
+**Public repository:** https://github.com/DavidAtanoff/materials-synthesis-stability-audit
 
 ---
 
@@ -52,7 +52,7 @@ The eight records are IDs **8240, 4054, 12577, 7746, 12677, 10086, 13737, 10216*
 
 ### 2.2 The embedded dataset values are MP mixed `gga_gga+u_r2scan`, not pure GGA
 
-The previous submission package described the stored dataset hull values as “legacy GGA/GGA+U.” A checked random sample of **50 mapped MP phases** shows that the stored `mp_eabovehull` field matches:
+The stored dataset hull values have been described as “legacy GGA/GGA+U.” A checked random sample of **50 mapped MP phases** shows that the stored `mp_eabovehull` field matches:
 
 - MP live **`gga_gga+u_r2scan` mixed compatibility** in **50/50 cases (100%)** within 10⁻⁶ eV/atom;
 - pure **`gga_gga+u`** in **44/50 cases (88%)**;
@@ -62,7 +62,7 @@ For the eight residual pairs the consequence is concrete: **seven of the eight s
 
 - The **pure-r²SCAN gaps and the 172/180 resolution count are unchanged**.
 - Statements about “legacy GGA vs r²SCAN” must be read carefully: for 7 of the 8 residuals there is **no change between the embedded value and pure r²SCAN**; those seven are already r²SCAN results in the stored data. The real change in the dataset’s stored values relative to pure GGA is largest for AlCr₂ (GGA 0 → embedded/r²SCAN 0.1048), Co₂Ti (GGA 0.0056 → 0.0505), CoSb (0 → 0.0597), Mn₂B (0 → 0.0985), and Cr₂B (0.0009 → 0.0672).
-- We recommend that any communication with the authors frame the table column **`legacy_gga_hull` as “embedded MP mixed-compatibility value”** rather than asserting it is pure GGA. This is a provenance correction, not a change to the eight gaps.
+- **Table interpretation:** the table column **`legacy_gga_hull` is the embedded MP mixed-compatibility value** rather than pure GGA. This is a provenance correction, not a change to the eight gaps.
 
 ### 2.3 Why a 0 K hull can misrank an experimentally observed phase
 
@@ -418,17 +418,17 @@ These are text-mining limitations of the kind the original dataset paper already
 
 ---
 
-## 12. Recommendations before any outreach
+## 12. Recommendations for database and dataset curation
 
 1. **Do not claim “eight proven kinetic traps.”** The defensible statement is: “After r²SCAN re-auditing, 8 of 180 fully-covered records remain above the 0.05 eV/atom screening gap; a forensic study traces all 8 to MP polymorph/hull errors, finite-T/P phase boundaries, kinetic incomplete reactions, and extraction/context omissions (table in `EIGHT_RESIDUAL_ANOMALIES_STUDY.md`).”
-2. **Report the provenance correction.** Stored `mp_eabovehull` values match MP’s mixed `gga_gga+u_r2scan` compatibility (50/50 random check), not pure GGA; 7 of the 8 embedded byproduct hull values already equal live pure r²SCAN. This matters to the authors because the paper describes the 15% claim using legacy GGA/GGA+U values.
-3. **Recommend concrete MP fixes to the authors/MP:**
+2. **State the provenance correction.** Stored `mp_eabovehull` values match MP’s mixed `gga_gga+u_r2scan` compatibility (50/50 random check), not pure GGA; 7 of the 8 embedded byproduct hull values already equal live pure r²SCAN. The dataset paper describes the 15% claim using legacy GGA/GGA+U values.
+3. **Concrete MP and dataset fixes:**
    - add/relax the oF48 Fddd Mn₂B ground state (or note the tI12-only MP entry);
    - use experimental Cmcm CrB (mp-260) and C40 P6₄22 CrSi₂ (mp-11191) as the reference structures;
    - re-check r²SCAN functional behavior for AlCr₂, CoSb, Co₂Ti (C15/C36), Cr₂B (Fddd), Cr₅Si₃;
    - add pressure to the dataset schema and tag HPHT/DAC records (Mg₂Si/Mg₉Si₅, Mn₃B₄/MnB₂);
    - retain the temperature and excess-amount modifiers in records (Cr₂AlC PLS series, MnB +3 wt% Mn, CoTi SHS combustion T).
-4. **In the submission package**, attach the full report, updated README, 180-row CSV, verifier, and a concise 8-row forensic classification CSV; keep the request modest and ask the authors to correct any mapping/provenance error.
+4. **Reuse and verification:** the 180-record table, 8-row forensic classification CSV, and 38-line verifier in this repository reproduce all counts; corrections to mappings or MP IDs are welcome through repository issues.
 
 ---
 

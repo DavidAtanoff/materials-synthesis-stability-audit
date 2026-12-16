@@ -46,7 +46,7 @@ The full 180-record table is in [`data/audit_results_180.csv`](data/audit_result
 
 ## Provenance of the embedded hull values
 
-The original dataset stores `mp_eabovehull`. The prior audit package called these values “legacy GGA/GGA+U.” A checked random sample of **50 mapped MP phases** shows that the stored field actually matches:
+The original dataset stores `mp_eabovehull`. These values are sometimes called “legacy GGA/GGA+U,” but a checked random sample of **50 mapped MP phases** shows that the stored field actually matches:
 
 | Live MP scheme | Matches | Rate |
 |---|---:|---:|
